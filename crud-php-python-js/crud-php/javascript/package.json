@@ -1,0 +1,13 @@
+{
+  "name": "crud-mahasiswa-javascript",
+  "version": "1.0.0",
+  "description": "CRUD data mahasiswa dengan Node.js, SQLite (node:sqlite) dan Fetch API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
